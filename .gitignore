@@ -1,0 +1,42 @@
+# Rust
+/target/
+Cargo.lock
+
+# UEFI artifacts
+*.efi
+*.fd
+OVMF_VARS_temp.fd
+
+# Build outputs
+/disk/
+disk.img
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# Documentation builds
+/book/
+/doc/
+
+# Test artifacts
+test-*.img
+*.qcow2
+
+# Editor backups
+*.bak
+*.orig
